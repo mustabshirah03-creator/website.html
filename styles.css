@@ -1,0 +1,48 @@
+html{
+  scroll-behavior: smooth;
+}
+body{
+  background-color: #252525;
+  font-family: "Baloo Tamma 2", cursive;
+}
+.m-heading{
+  font-family: "Roboto Slab", sarif;
+}
+.text-white{
+  color: white;
+}
+.main-container{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://img.freepik.com/free-vector/gradient-abstract-wireframe-background_23-2149009903.jpg?semt=ais_hybrid&w=740&q=80");
+  background-attachment: fixed;
+  background-size: cover;
+}
+.main-row h1{
+  font-size: 5rem;
+}
+.main-row img{
+  width: auto;
+  height: 100vh;
+}
+.about{
+  background: #313552;
+  border-radius: 0.5rem;
+  
+}
+.card{
+  border-bottom: 8px solid #f5ba09;
+}
+#social-media{
+  background-color: #313552;
+}
+.media-link{
+  padding: 1rem;
+  max-width: 15rem;
+  margin-left: 1rem;
+  border: 2px solid #f5ba09;
+  border-radius: 0.5rem;
+}
